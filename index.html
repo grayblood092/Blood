@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+<title>Flight of the Realm — A Medieval Flappy Adventure</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game" width="480" height="720"></canvas>
+
+    <!-- Character select / start screen -->
+    <div id="menu" class="overlay">
+      <h1 class="title">Flight of the Realm</h1>
+      <p class="subtitle">Choose your beast and brave the castle gauntlet</p>
+      <div id="char-grid"></div>
+      <button id="start-btn" class="btn">Take Flight</button>
+      <p class="hint">Tap / Click / Space to flap • dodge the castle ruins • beware the fireballs</p>
+    </div>
+
+    <!-- Game over screen -->
+    <div id="gameover" class="overlay hidden">
+      <h1 class="title">You Have Fallen</h1>
+      <p class="score-line">Score: <span id="final-score">0</span></p>
+      <p class="score-line best">Best: <span id="best-score">0</span></p>
+      <button id="retry-btn" class="btn">Fly Again</button>
+      <button id="menu-btn" class="btn btn-ghost">Change Beast</button>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+      <span id="live-score">0</span>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
